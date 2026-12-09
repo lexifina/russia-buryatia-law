@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:16:37Z",
+ "generated": "2026-12-09T16:08:32Z",
  "latest": {
   "pravo-buryatia|russia/buryatia/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1766,
     "source_in_scope": 1766
    },
-   "check_id": "ru-pravo-buryatia-20261208T052452Z",
+   "check_id": "ru-pravo-buryatia-20261209T151547Z",
    "commits": null,
    "corpus": "russia/buryatia/acts",
    "error": null,
-   "finished": "2026-12-08T05:25:32Z",
+   "finished": "2026-12-09T15:16:28Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region03: 1766 law-type documents listed (every page read); 1766 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1766 law-type documents in block region03; newest published 2026-11-24",
    "source": "pravo-buryatia",
-   "started": "2026-12-08T05:24:52Z",
+   "started": "2026-12-09T15:15:47Z",
    "unexplained": 0,
    "update": {
     "labels_kept_as_published": "178 law labels on this repository were built with a broken text encoding; kept as published (correcting them needs a rebuild decision)",
