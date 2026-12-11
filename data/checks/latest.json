@@ -1,41 +1,25 @@
 {
- "generated": "2026-12-10T01:04:18Z",
+ "generated": "2026-12-11T15:06:54Z",
  "latest": {
   "pravo-buryatia|russia/buryatia/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 2,
-    "match_old": 0,
-    "method": "each sampled entry's own record on the portal (/api/Document?eoNumber=...), its title, number and date signed against the listing's",
-    "sampled": 2
-   },
-   "census": {
-    "checked": 1766,
-    "current": 1766,
-    "gone": 0,
-    "held": 1766,
-    "newest_in_repo": "2026-11-24",
-    "pending": 0,
-    "repo": 1766,
-    "source_in_scope": 1766
-   },
-   "check_id": "ru-pravo-buryatia-20261210T000713Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ru-pravo-buryatia-20261211T150420Z",
    "commits": null,
    "corpus": "russia/buryatia/acts",
-   "error": null,
-   "finished": "2026-12-10T00:07:59Z",
+   "error": "RuntimeError: russia-buryatia-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:04:22Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region03: 1766 law-type documents listed (every page read); 1766 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 12,
+   "requests": 0,
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -43,24 +27,11 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "1766 law-type documents in block region03; newest published 2026-11-24",
+   "snapshot": null,
    "source": "pravo-buryatia",
-   "started": "2026-12-10T00:07:13Z",
+   "started": "2026-12-11T15:04:20Z",
    "unexplained": 0,
-   "update": {
-    "labels_kept_as_published": "178 law labels on this repository were built with a broken text encoding; kept as published (correcting them needs a rebuild decision)",
-    "parts": []
-   },
-   "verify": {
-    "cycle_days": 1,
-    "examples": [],
-    "held": 13,
-    "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
-    "ok": true,
-    "swept": 13,
-    "versions_checked": 193,
-    "versions_differ": 0
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
