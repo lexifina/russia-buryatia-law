@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T15:07:10Z",
+ "generated": "2026-12-14T15:08:10Z",
  "latest": {
   "pravo-buryatia|russia/buryatia/acts": {
-   "attempt": 5,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-buryatia-20261213T150420Z",
+   "check_id": "ru-pravo-buryatia-20261214T150435Z",
    "commits": null,
    "corpus": "russia/buryatia/acts",
    "error": "RuntimeError: russia-buryatia-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-13T15:04:21Z",
+   "finished": "2026-12-14T15:04:37Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-buryatia",
-   "started": "2026-12-13T15:04:20Z",
+   "started": "2026-12-14T15:04:35Z",
    "unexplained": 0,
    "verify": null
   }
