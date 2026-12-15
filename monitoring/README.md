@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Republic of Buryatia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-14 15:04 UTC, Republic of Buryatia: Official Internet Portal of Legal Information (region03): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-15 15:04 UTC, Republic of Buryatia: Official Internet Portal of Legal Information (region03): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-15 15:04](checks/2026-12.md#ru-pravo-buryatia-20261215t150419z) | pravo-buryatia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 14:04](checks/2026-12.md#ru-pravo-buryatia-20261215t140421z) | pravo-buryatia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 13:04](checks/2026-12.md#ru-pravo-buryatia-20261215t130421z) | pravo-buryatia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 12:04](checks/2026-12.md#ru-pravo-buryatia-20261215t120422z) | pravo-buryatia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 11:04](checks/2026-12.md#ru-pravo-buryatia-20261215t110422z) | pravo-buryatia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 10:04](checks/2026-12.md#ru-pravo-buryatia-20261215t100420z) | pravo-buryatia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 09:04](checks/2026-12.md#ru-pravo-buryatia-20261215t090420z) | pravo-buryatia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-15 05:11](checks/2026-12.md#ru-pravo-buryatia-20261215t051158z) | pravo-buryatia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 15:04](checks/2026-12.md#ru-pravo-buryatia-20261214t150435z) | pravo-buryatia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 14:04](checks/2026-12.md#ru-pravo-buryatia-20261214t140435z) | pravo-buryatia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-14 13:04](checks/2026-12.md#ru-pravo-buryatia-20261214t130439z) | pravo-buryatia | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
